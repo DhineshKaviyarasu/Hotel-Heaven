@@ -22,7 +22,7 @@ function App() {
   return (
     <>
       <main>
-        <Router>
+        <Router basename="/Hotel-Heaven">
           <NavBar />
           <Routes>
             <Route path='/' element={<Home />} />
