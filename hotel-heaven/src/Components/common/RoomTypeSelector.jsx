@@ -20,6 +20,7 @@ export const RoomTypeSelector = ({ handleRoomInputChange, newRoom }) => {
   const handleAddNewRoomType = () => {
     if (newRoomType.trim() !== '') {
       setRoomTypes([...roomTypes, newRoomType.trim()]);
+      handleRoomInputChange({ target: { name: "roomType", value: newRoomType.trim() } });
       setNewRoomType('');
       setShowNewRoomTypeInput(false);
     }
