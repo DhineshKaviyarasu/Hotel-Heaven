@@ -45,9 +45,10 @@ export const AddRoom = () => {
     e.preventDefault()
     try{
 
-      const  success = await addRoom(newRoom.photo,newRoom.roomType,newRoom.roomPrice);
-      if(success !== undefined){
-        setSuccessMessage("A new Was Added to the Database");
+      const addedType = newRoom.roomType;
+      const success = await addRoom(newRoom.photo,newRoom.roomType,newRoom.roomPrice);
+      if(success){
+        setSuccessMessage(`A new ${addedType} room was added to the database`);
         setNewRoom({photo:null,roomType:"",roomPrice:""});
         setImagePre("");
         setErrorMessage("");
